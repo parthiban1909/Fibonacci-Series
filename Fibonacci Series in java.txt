@@ -1,0 +1,20 @@
+ public class Main {
+    public static void main(String[] args) {
+
+ int m=500 ,firstTerm=0,secondTerm=1;
+
+System.out.println("Fibonacci Series till"+ m +"terms:");
+    for (int i = 1; i <= m; ++i) 
+    {
+        
+    System.out.println(firstTerm+","); 
+
+
+
+
+     int nextTerm=firstTerm+secondTerm;
+     firstTerm=secondTerm;
+     secondTerm=nextTerm;
+ }
+    }
+}
